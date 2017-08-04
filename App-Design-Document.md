@@ -22,13 +22,13 @@ Welcome to the MakingApps wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+I am aiming to create an app that the home screen will move containing animation.
 
 #### Audience
-[who is this app targeting?]
+Anyone who feels that he/she wants to enjoy moving home screen.
 
 #### Experience
-[how will your users interact with this app?]
+As a normal user, I want to see moving home screen so that I will not feel bored about it.
 
 [Back to top ^](#)
 
